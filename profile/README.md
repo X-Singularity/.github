@@ -1,4 +1,4 @@
-## Hi there 👋 大家好！我是老周！周易的周，老实人的老！OldJohn86!Hi there 👋 Hello everyone! I’m Lao Zhou — “Zhou” as in Zhouyi (the I Ching), and “Lao” as in an honest guy! OldJohn86 here!
+## 大家好！👋 我是老周！周易的周，老实人的老！Hi there 👋 Hello everyone! I’m Lao Zhou — “Zhou” as in Zhouyi (the I Ching), and “Lao” as in an honest guy! OldJohn86 here!
 平时喜欢做一些好玩的有趣的开源项目！欢迎各位积极留言探讨交流反馈！I enjoy building fun and interesting open-source projects. Feel free to leave comments, share your thoughts, and send feedback!
 
 <!--
